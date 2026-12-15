@@ -19,3 +19,8 @@ variable "admin_cidrs" {
   description = "IPs allowed to reach the EKS API"
   type        = list(string)
 }
+
+variable "gitops_repo_url" {
+  type    = string
+  default = "https://github.com/Sathwik-B33/eks-platform-gitops.git"
+}
