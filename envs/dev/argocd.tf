@@ -40,5 +40,8 @@ resource "helm_release" "argocd_root_app" {
     }
   })]
 
-  depends_on = [helm_release.argocd]
+  depends_on = [
+    helm_release.argocd,
+    aws_eks_pod_identity_association.external_secrets,
+  ]
 }
